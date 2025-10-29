@@ -1,0 +1,74 @@
+body {
+  background: #f4f6f8;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 400px;
+  margin: 50px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Buttons layout */
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+button {
+  flex: 1;
+  background-color: #007bff;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Reset button different color */
+#resetBtn {
+  background-color: #6c757d;
+}
+
+#resetBtn:hover {
+  background-color: #565e64;
+}
+
+/* ✅ Result box styling (outside the form) */
+#result {
+  width: 400px;
+  margin: 20px auto;
+  padding: 15px;
+  background: #e9ffe9;
+  border-left: 4px solid #28a745;
+  border-radius: 5px;
+  display: none;
+}
